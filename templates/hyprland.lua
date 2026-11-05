@@ -147,6 +147,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("nu -c '{{imbue}} watch'")
     hl.exec_cmd("mpc add / & mpc repeat on & mpc random on")
     hl.exec_cmd(terminal)
+    hl.exec_cmd("udiskie")
 end)
 
 -- app shortcuts

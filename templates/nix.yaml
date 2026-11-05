@@ -50,7 +50,7 @@ commands:
     package: firefox firefox-ublock-origin
 
   hyprland: # window manager
-    package: hyprland polkit brightnessctl
+    package: hyprland polkit brightnessctl udiskie
     files:
       hyprland.lua: ~/.config/hypr/hyprland.lua
 
